@@ -67,3 +67,7 @@ Gravação dos próprios dados;
 
 -Link do Modelo Exportado:
 https://teachablemachine.withgoogle.com/models/jPd6nQ4_t/
+
+-Relatório:
+O modelo foi treinado para reconhecer os sinais das letras A, B & C da língua brasileira de sinais. Houve erros principalmente 
+em relação a distância, visto o fato de que o modelo foi feito para reconhecer os sinais em uma distância mais próxima à câmera. O modelo se mostrou capaz de reconhecer mesmo com a poluição de fundo e quantidade de dados relativamente simples para o objetivo final.
